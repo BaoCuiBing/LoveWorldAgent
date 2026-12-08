@@ -1,0 +1,88 @@
+{
+  "agent": {
+    "command_timeout_seconds": 60,
+    "enabled": true,
+    "max_turns": 200,
+    "model": "deepseek-v4-flash",
+    "timeout_seconds": 180
+  },
+  "llm": [
+    {
+      "provider": "deepseek",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "sk-5aaa0f3b21084f5eaf738c0f0e4df8a9",
+      "model": "deepseek-v4-flash",
+      "enabled": true,
+      "context": "1M",
+      "thinking": "medium",
+      "display": "DeepSeek",
+      "vision": true
+    },
+    {
+      "provider": "kimi",
+      "base_url": "https://api.moonshot.cn/v1",
+      "api_key": "sk-KvNijt1OY6cKDvZDSRrAsiH6SWowyOjo9W2vbpVVKZoBAUXT",
+      "model": "kimi-k2.6",
+      "enabled": true,
+      "context": "1M",
+      "thinking": "medium",
+      "display": "Kimi",
+      "vision": true
+    },
+    {
+      "provider": "glm",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "api_key": "ad993bedc09f4710b33ce26e4631bd1d.Muhg9HiURvZjRZeI",
+      "model": "glm-5.3-flash",
+      "enabled": true,
+      "context": "600k",
+      "thinking": "high",
+      "display": "GLM",
+      "vision": true
+    },
+    {
+      "provider": "huawei",
+      "base_url": "https://api.modelarts-maas.com/v2",
+      "api_key": "N3Zj6aCi5kuQ1V6tvNAuNlMcevfZNYDVLekwrhS-iy7b2WMItCkbznArOBx9HXirO-3vhmR0M7iOlg2lZhhh0w",
+      "model": "openpangu-2.1-pro",
+      "enabled": true,
+      "context": "600k",
+      "thinking": "enabled",
+      "display": "华为",
+      "vision": false
+    },
+    {
+      "provider": "huawei",
+      "base_url": "https://api.modelarts-maas.com/v2",
+      "api_key": "N3Zj6aCi5kuQ1V6tvNAuNlMcevfZNYDVLekwrhS-iy7b2WMItCkbznArOBx9HXirO-3vhmR0M7iOlg2lZhhh0w",
+      "model": "glm-5.3",
+      "enabled": true,
+      "context": "1M",
+      "thinking": "high",
+      "display": "华为",
+      "vision": false
+    },
+    {
+      "provider": "huawei",
+      "base_url": "https://api.modelarts-maas.com/v2",
+      "api_key": "N3Zj6aCi5kuQ1V6tvNAuNlMcevfZNYDVLekwrhS-iy7b2WMItCkbznArOBx9HXirO-3vhmR0M7iOlg2lZhhh0w",
+      "model": "glm-5.2",
+      "enabled": true,
+      "context": "1M",
+      "thinking": "high",
+      "display": "华为",
+      "vision": false
+    },
+    {
+      "provider": "huawei",
+      "base_url": "https://api.modelarts-maas.com/v2",
+      "api_key": "N3Zj6aCi5kuQ1V6tvNAuNlMcevfZNYDVLekwrhS-iy7b2WMItCkbznArOBx9HXirO-3vhmR0M7iOlg2lZhhh0w",
+      "model": "deepseek-v4.1-flash-1017",
+      "enabled": true,
+      "context": "1M",
+      "thinking": "max",
+      "display": "华为",
+      "vision": true
+    }
+  ]
+}

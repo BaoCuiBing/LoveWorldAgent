@@ -1,0 +1,50 @@
+{
+  "mode": "full",
+  "groups": {
+    "mcp": {
+      "label": "MCP工具",
+      "enabled": true,
+      "commands": {
+        "Chrome DevTools MCP": true,
+        "GitHub": true
+      }
+    },
+    "shell": {
+      "label": "终端",
+      "enabled": true,
+      "commands": {
+        "rm -rf /": false,
+        "rm -rf /*": false,
+        "mkfs": false,
+        "dd if=": false,
+        "chmod -R 777": false,
+        "chown -R": false,
+        "shutdown": false,
+        "reboot": false,
+        "systemctl stop": false,
+        "kill -9": false,
+        "apt remove": false,
+        "apt purge": false,
+        "iptables -F": false,
+        "curl | sh": false,
+        ":(){ :|:& };:": false
+      }
+    },
+    "builtin": {
+      "label": "内置工具",
+      "enabled": true,
+      "commands": {
+        "内置浏览器": true
+      }
+    }
+  },
+  "builtin_enabled": {
+    "browser": true
+  },
+  "custom": [
+    "cd /www/wwwroot/OmniParser && find . -maxdepth 4 -iname 'readme*' -o -maxdepth 4 -iname '*.md' | grep -v node_modules | grep -v target | head -40; echo '---'; du -sh omni_parser_rust/models/* 2>/dev/null; echo '---'; ls omni_parser_rust/models/OmniParser-v2.0 2>/dev/null; ls omni_parser_rust/models/OmniParser-v2.0/icon_detect 2>/dev/null; ls omni_parser_rust/models/OmniParser-v2.0/icon_caption_ov 2>/dev/null | head",
+    "set -o pipefail; curl -sS -L --max-time 20 -o /tmp/three.module.js -w 'HTTP %{http_code} | %{size_download} bytes\\n' https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js 2>&1; ls -lh /tmp/three.module.js 2>/dev/null",
+    "npm config get registry 2>/dev/null; timeout 15 npm view three version 2>&1 | tail -n 5",
+    "rm -rf /tmp/three-pkg && mkdir -p /tmp/three-pkg && cd /tmp/three-pkg && npm pack three@0.160.0 --silent && tar -tf three-0.160.0.tgz | grep -E 'build/three|examples/jsm/controls/OrbitControls.js' | head -n 20"
+  ]
+}

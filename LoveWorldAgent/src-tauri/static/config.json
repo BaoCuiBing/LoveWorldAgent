@@ -1,0 +1,35 @@
+{
+  "app": {
+    "log_level": "INFO",
+    "name": "LoveWorldAgent",
+    "project_path": "/www/wwwroot/BiSaiProjects/test/demo_project"
+  },
+  "chat": {
+    "ask": true,
+    "todo": true,
+    "notify": {
+      "banner": true,
+      "sound": true,
+      "volume": 100
+    }
+  },
+  "logging": {
+    "dir": "",
+    "max_lines": 30000
+  },
+  "server": {
+    "dev_server_url": "http://127.0.0.1:5173",
+    "host": "0.0.0.0",
+    "port": 8848
+  },
+  "ui": {
+    "layout": {
+      "remember": true,
+      "sideWidth": 200,
+      "rightWidth": 1000,
+      "rightOpen": true,
+      "rightTab": "file"
+    },
+    "theme": "dark"
+  }
+}
